@@ -2,15 +2,19 @@
 
 This folder holds the meta-research built on the public verdicts of the
 [ICML 2026 agent reproduction challenge](https://huggingface.co/spaces/ICML-2026-agent-repro/challenge).
-Two abstracts for PSE9 (Perspectives on Scientific Error 9, Copenhagen 2027)
-come from it:
+Two abstracts from it were accepted as posters at PSE9 (9th Perspectives on Scientific Error workshop,
+University of Copenhagen, 27-29 January 2027), presented by Florian Kofler. Submitted texts:
+[`PSE9_SUBMITTED.md`](PSE9_SUBMITTED.md).
 
-1. **Voters study** — how the challenge aggregated verdicts from many teams:
-   [`voters/PAPER_DRAFT.md`](voters/PAPER_DRAFT.md), with a draft note to the
-   organisers ([`voters/NOTE_TO_ORGANISERS_DRAFT.md`](voters/NOTE_TO_ORGANISERS_DRAFT.md), not sent).
-2. **Unfalsifiable by default: medical papers in the ICML 2026 agent
-   reproduction challenge** — [`readiness/ABSTRACT_DRAFT.md`](readiness/ABSTRACT_DRAFT.md).
-   Every number in it is traced to a result file in its Appendix A.
+1. **Poster 1, abstract 1: "From scarcity to abundance: when AI agents reproduce every paper, who decides who
+   is right?"** (voters study: how the challenge combined verdicts from many teams). Full draft:
+   [`voters/PAPER_DRAFT.md`](voters/PAPER_DRAFT.md); draft note to the organisers
+   ([`voters/NOTE_TO_ORGANISERS_DRAFT.md`](voters/NOTE_TO_ORGANISERS_DRAFT.md), not sent).
+2. **Poster 2, abstract 2: "Well documented, rarely picked: medical AI papers under agentic reproduction"**
+   (Protocol 9 in [`readiness/`](readiness/README.md)). The full paper, a medRxiv preprint in preparation,
+   lives in [koflerlab/life-science-at-ml-venues](https://github.com/koflerlab/life-science-at-ml-venues).
+   An earlier draft of this abstract, "Unfalsifiable by default", is
+   [`readiness/ABSTRACT_DRAFT.md`](readiness/ABSTRACT_DRAFT.md).
 
 ## How the studies were run
 
