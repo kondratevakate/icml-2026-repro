@@ -25,13 +25,30 @@ This repository has two parts.
 | [`tools/`](tools/) | Logbook scaffold and validator, medical target scan, the pipeline of the project page, the index builder | the docstring of each script |
 | [`audit/`](audit/), [`docs/`](docs/) | Tables, source and a static render of the medical reproducibility map | [the map section](#medical-reproducibility-map) and the [live page](https://kondratevakate.github.io/icml-2026-repro/medical-reproducibility.html) |
 
+## PSE9 posters (Copenhagen, 27-29 January 2027)
+
+Two abstracts built on this repository were accepted as posters at the 9th Perspectives on Scientific Error
+workshop (PSE9, University of Copenhagen). Florian Kofler presents both. The submitted abstract texts are in
+[`verdict_audit/PSE9_SUBMITTED.md`](verdict_audit/PSE9_SUBMITTED.md).
+
+In plain words: in 2026, AI agents (programs built on large language models) became able to download a paper's
+code, run it and report whether the paper's claims hold. The ICML 2026 conference ran an open challenge in which
+many teams sent such agents to reproduce its accepted papers. Each attempt produced a written report (a logbook),
+and a language model acting as judge labelled every claim verified, falsified, toy (held only on a reduced setup)
+or inconclusive. Both posters study what this crowd of checks could and could not decide.
+
+| Poster | In one sentence | Full paper | Evidence |
+|---|---|---|---|
+| 1. *From scarcity to abundance: when AI agents reproduce every paper, who decides who is right?* Kondrateva, Kofler | Teams checking the same claim often disagree, most of all on "falsified", and a majority vote kept only one of the four errors the organisers confirmed. | Full draft, not yet a preprint: [`verdict_audit/voters/PAPER_DRAFT.md`](verdict_audit/voters/PAPER_DRAFT.md) | [`verdict_audit/voters/`](verdict_audit/voters/README.md) |
+| 2. *Well documented, rarely picked: medical AI papers under agentic reproduction.* Kondrateva, Kofler, Simkó | Medical and life-science papers at major ML venues report code, open data and variance more often than other papers, yet in the challenge they got a clear verdict less often. | medRxiv preprint in preparation, in its own repository: [koflerlab/life-science-at-ml-venues](https://github.com/koflerlab/life-science-at-ml-venues) | there, and the earlier protocols in [`verdict_audit/`](verdict_audit/README.md) |
+
 ## Papers built on this repository
 
 | Paper | Status | Draft | Evidence |
 |---|---|---|---|
-| Voters: how the ICML 2026 agent reproduction challenge aggregated verdicts | PSE9 2027 abstract, draft | [`verdict_audit/voters/PAPER_DRAFT.md`](verdict_audit/voters/PAPER_DRAFT.md) | [`verdict_audit/voters/`](verdict_audit/voters/README.md) |
-| Unfalsifiable by default: medical papers in the ICML 2026 agent reproduction challenge | PSE9 2027 abstract, draft | [`verdict_audit/readiness/ABSTRACT_DRAFT.md`](verdict_audit/readiness/ABSTRACT_DRAFT.md) | provenance table in its Appendix A |
-| A 2025–2026 baseline of reproducibility practice in life-science ML | protocol 9, data collection running | none yet | [`verdict_audit/readiness/README.md`](verdict_audit/readiness/README.md) |
+| From scarcity to abundance: when AI agents reproduce every paper, who decides who is right? (voters study) | PSE9 2027 poster 1; full draft | [`verdict_audit/voters/PAPER_DRAFT.md`](verdict_audit/voters/PAPER_DRAFT.md) | [`verdict_audit/voters/`](verdict_audit/voters/README.md) |
+| Reported reproducibility practices and agentic reproduction outcomes in medical and life-science papers at major ML conferences (Protocol 9) | PSE9 2027 poster 2; medRxiv preprint in preparation | [koflerlab/life-science-at-ml-venues](https://github.com/koflerlab/life-science-at-ml-venues) | there; Protocol 9 also in [`verdict_audit/readiness/`](verdict_audit/readiness/README.md) |
+| Unfalsifiable by default: medical papers in the ICML 2026 agent reproduction challenge | earlier abstract draft, superseded by poster 2 | [`verdict_audit/readiness/ABSTRACT_DRAFT.md`](verdict_audit/readiness/ABSTRACT_DRAFT.md) | provenance table in its Appendix A |
 
 ## Reproducing the verdict audit
 

@@ -4,6 +4,12 @@ Submitted by Kate on 2026-10-23 (deadline 2026-10-23, midnight CET) through the 
 https://errorsin.science/. Format requested: talk (organisers consider declined talks for a poster). Notification
 expected mid-November 2026. Texts below are as entered in the form; contact and fee-waiver answers are not recorded.
 
+Outcome: both abstracts were accepted as posters (organisers' letters of 2026-11-16 and 2026-11-19). Florian Kofler
+presents both. Author lists on the posters: abstract 1, Kondrateva and Kofler; abstract 2, Kondrateva, Kofler and
+Simkó. The full paper of abstract 1 is [`voters/PAPER_DRAFT.md`](voters/PAPER_DRAFT.md); the full paper of abstract 2
+is the medRxiv preprint in preparation in
+[koflerlab/life-science-at-ml-venues](https://github.com/koflerlab/life-science-at-ml-venues).
+
 ## Abstract 1 (voters study, `voters/`)
 
 Author: Ekaterina Kondrateva (Hertie and Maastricht University; exact wording as entered by Kate in the form). Field:
